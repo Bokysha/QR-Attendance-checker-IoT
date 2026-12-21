@@ -85,5 +85,5 @@ python AttendanceMerger.py Dec-21-2026.xlsx
 
 ## Author
 
-Bogdan Matijević (405/2022)  
+Bogdan Matijević  
 Faculty of Technical Sciences in Čačak (FTN Čačak)
